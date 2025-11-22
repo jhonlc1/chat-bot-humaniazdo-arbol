@@ -1,0 +1,5 @@
+{
+  "name": "ArboBot AI",
+  "description": "Un chatbot inteligente que combina el poder de Gemini con estructuras de datos de árbol binario para la toma de decisiones estructurada.",
+  "requestFramePermissions": []
+}
